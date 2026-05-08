@@ -1,0 +1,630 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Janine — Luxury Home Interiors (Mockup)</title>
+  <meta name="description" content="Janine mockup homepage — luxury editorial e-commerce experience." />
+
+  <!-- Fonts: luxury editorial pairing (serif headline + clean sans UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Ambient grain overlay -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Top announcement -->
+  <div class="topbar">
+    <div class="wrap topbar__inner">
+      <span class="topbar__pill">Kuala Lumpur</span>
+      <p class="topbar__msg">Showroom pieces, bespoke upholstery, and curated European brands — mockup experience.</p>
+      <button class="topbar__close" type="button" aria-label="Dismiss announcement" data-close-topbar>×</button>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" data-header>
+    <div class="wrap header__inner">
+      <a class="brand" href="#" aria-label="Janine Home">
+<img
+  src="assets/img/logo/1.png"
+  data-logo
+  data-logo-top="assets/img/logo/2.png"
+  data-logo-scrolled="assets/img/logo/1.png"
+  alt="Janine"
+  class="brand__logo"
+/>
+   </a>
+
+      <nav class="nav" aria-label="Primary">
+        <button class="nav__toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>
+          <span></span><span></span>
+        </button>
+
+        <div class="nav__panel" data-nav-panel>
+          <ul class="nav__list">
+            <li class="nav__item"><a href="index.html" class="nav__link">Home</a></li>
+            <li class="nav__item has-dd">
+              <a href="shop.html" class="nav__link">Shop</a>
+              <div class="dd" role="dialog" aria-label="Shop menu">
+                <div class="dd__grid">
+                  <div class="dd__col">
+                    <p class="dd__title">Furniture</p>
+                    <a class="dd__link" href="#">Occasional Chairs</a>
+                    <a class="dd__link" href="#">Benches & Ottomans</a>
+                    <a class="dd__link" href="#">Tables & Consoles</a>
+                    <a class="dd__link" href="#">New Arrivals</a>
+                  </div>
+                  <div class="dd__col">
+                    <p class="dd__title">Soft Furnishings</p>
+                    <a class="dd__link" href="#">Cushions</a>
+                    <a class="dd__link" href="#">Pillows</a>
+                    <a class="dd__link" href="#">Throws & Linens</a>
+                    <a class="dd__link" href="#">Textiles</a>
+                  </div>
+                  <div class="dd__col">
+                    <p class="dd__title">Lighting</p>
+                    <a class="dd__link" href="#">Table Lamps</a>
+                    <a class="dd__link" href="#">Wall Lights</a>
+                    <a class="dd__link" href="#">Pendants</a>
+                  </div>
+
+                  <!-- ✅ Use landscape editorial image from heroorany -->
+                  <div class="dd__col dd__feature">
+                    <img src="assets/img/heroorany/11.png" alt="Interior editorial scene" loading="lazy" />
+                    <div class="dd__featureText">
+                      <p class="kicker">Editorial</p>
+                      <p class="dd__featureTitle">The Winter Salon</p>
+                      <p class="muted">Curated objects, warm metals, and tactile fabrics — styled for modern heritage homes.</p>
+                      <a class="btn btn--ghost" href="#">Explore</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="nav__item"><a href="#" class="nav__link">Fabrics & Wallpapers</a></li>
+            <li class="nav__item"><a href="#" class="nav__link">Bespoke</a></li>
+            <li class="nav__item"><a href="#" class="nav__link">Journal</a></li>
+            <li class="nav__item"><a href="showrooms.html" class="nav__link">Showrooms</a></li>
+          </ul>
+
+          <div class="nav__actions">
+            <button class="iconBtn" type="button" aria-label="Search" data-open-search>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 3a7.5 7.5 0 105.1 13l3.7 3.7 1.4-1.4-3.7-3.7A7.5 7.5 0 0010.5 3zm0 2a5.5 5.5 0 110 11 5.5 5.5 0 010-11z"/></svg>
+            </button>
+            <button class="iconBtn" type="button" aria-label="Account">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4.5 4.5 0 10-4.5-4.5A4.5 4.5 0 0012 12zm0 2c-4.4 0-8 2.2-8 5v2h16v-2c0-2.8-3.6-5-8-5z"/></svg>
+            </button>
+            <button class="iconBtn" type="button" aria-label="Cart" data-open-cart>
+              <span class="badge" data-cart-badge>0</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a2 2 0 102 2 2 2 0 00-2-2zm10 0a2 2 0 102 2 2 2 0 00-2-2zM6.3 6l.7 2h13.7l-1.2 6.2a2 2 0 01-2 1.6H9.1a2 2 0 01-2-1.5L5.3 4H2V2h4a1 1 0 011 .8L7.3 4H22v2z"/></svg>
+            </button>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO: split + rotating editorial images (landscape only) -->
+    <section class="hero hero--overlay" aria-label="Featured" data-hero>
+  <!-- Full-bleed slideshow (same slides & data-* so JS still works) -->
+  <div class="hero__media" aria-hidden="true">
+    <div class="hero__slides" data-hero-slides>
+      <!-- Slide 1 -->
+      <figure class="heroSlide is-active" data-slide
+        data-kicker="Janine Home, Kuala Lumpur"
+        data-title="A Modern Heritage"
+        data-accent="for the Artful Home"
+        data-sub="Curated furniture, lighting, and soft furnishings — with bespoke upholstery and fabrics.">
+        <img src="assets/img/heroorany/21.png" alt="Warm interior styling scene" />
+      </figure>
+
+      <!-- Slide 2 -->
+      <figure class="heroSlide" data-slide
+        data-kicker="Heritage Styling"
+        data-title="Pattern, Texture"
+        data-accent="and Warm Light"
+        data-sub="An editorial blend of fabrics, ceramics, and crafted pieces — designed to feel collected over time.">
+        <img src="assets/img/heroorany/22.png" alt="Moody interior with warm lighting" />
+      </figure>
+
+      <!-- Slide 3 -->
+      <figure class="heroSlide" data-slide
+        data-kicker="Soft Textiles Edit"
+        data-title="Light, Calm"
+        data-accent="and Layered Comfort"
+        data-sub="Tonal upholstery, cushions, and gentle neutrals — refined for everyday living.">
+        <img src="assets/img/heroorany/23.png" alt="Bright interior with soft textiles" />
+      </figure>
+
+      <!-- Slide 4 -->
+      <figure class="heroSlide" data-slide
+        data-kicker="Curated Living"
+        data-title="Pieces with Presence"
+        data-accent="Made to Last"
+        data-sub="Quiet silhouettes, crafted details, and warm materials — a considered home, room by room.">
+        <img src="assets/img/heroorany/51.png" alt="Editorial interior styling scene" />
+      </figure>
+
+      <!-- Slide 5 -->
+      <figure class="heroSlide" data-slide
+        data-kicker="Showroom Edit"
+        data-title="Elevate Everyday"
+        data-accent="with Warm Neutrals"
+        data-sub="A calm foundation of texture and light — styled to feel timeless, not trendy.">
+        <img src="assets/img/heroorany/52.png" alt="Bright showroom interior" />
+      </figure>
+    </div>
+
+    <!-- OKA-like readability overlay (gradient) -->
+    <div class="hero__shade" aria-hidden="true"></div>
+  </div>
+
+  <!-- Centered text overlay -->
+  <div class="hero__content wrap">
+    <div class="hero__copyInner reveal" data-hero-copy>
+      <p class="kicker kicker--hero" data-hero-kicker>Janine Home, Kuala Lumpur</p>
+
+      <h1 class="hero__title hero__title--overlay">
+        <span data-hero-title>A Modern Heritage</span>
+        <span class="hero__titleAccent" data-hero-accent>for the Artful Home</span>
+      </h1>
+
+      <p class="hero__sub hero__sub--overlay" data-hero-sub>
+        Curated furniture, lighting, and soft furnishings — with bespoke upholstery and fabrics.
+      </p>
+
+      <div class="hero__cta hero__cta--overlay">
+        <a class="btn btn--hero" href="#new"><span>Shop Bestsellers</span></a>
+        <a class="btn btn--hero btn--heroGhost" href="#edit"><span>Explore the Edit</span></a>
+          <a class="btn btn--hero btn--heroGhost" href="#edit"><span>See More Products</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+    <!-- Marquee / ticker -->
+    <section class="ticker" aria-label="Highlights">
+      <div class="ticker__track" data-ticker>
+        <div class="ticker__item">Designer cushions •</div>
+        <div class="ticker__item">Warm metals •</div>
+        <div class="ticker__item">Blue & white ceramics •</div>
+        <div class="ticker__item">Bespoke upholstery •</div>
+        <div class="ticker__item">Curated lighting •</div>
+        <div class="ticker__item">Textiles & throws •</div>
+        <div class="ticker__item">Showroom styling •</div>
+      </div>
+    </section>
+
+    <!-- Curated collections -->
+    <section class="sceneGrid" aria-label="Shop by Collection">
+  <header class="sceneGrid__head">
+    <h2 class="sceneGrid__title">Shop by Collection</h2>
+  </header>
+
+  <div class="sceneGrid__grid">
+    <a class="sceneTile" href="#textiles">
+      <div class="sceneTile__media">
+        <img src="assets/img/heroorany/5.png" alt="Textiles & throws" />
+        <span class="sceneTile__pill">SHOP SCENE (1) <span aria-hidden="true">→</span></span>
+      </div>
+      <div class="sceneTile__meta">
+        <h3>Textiles & Throws</h3>
+      </div>
+    </a>
+
+    <a class="sceneTile" href="#storage">
+      <div class="sceneTile__media">
+        <img src="assets/img/heroorany/10.png" alt="Storage furniture" />
+        <span class="sceneTile__pill">SHOP SCENE (1) <span aria-hidden="true">→</span></span>
+      </div>
+      <div class="sceneTile__meta">
+        <h3>Storage Furniture</h3>
+      </div>
+    </a>
+
+    <a class="sceneTile" href="#lighting">
+      <div class="sceneTile__media">
+        <img src="assets/img/heroorany/15.png" alt="Lighting" />
+        <span class="sceneTile__pill">SHOP SCENE (1) <span aria-hidden="true">→</span></span>
+      </div>
+      <div class="sceneTile__meta">
+        <h3>Lighting</h3>
+      </div>
+    </a>
+
+    <a class="sceneTile sceneTile--wide" href="#materials">
+      <div class="sceneTile__media">
+        <img src="assets/img/heroorany/30.png" alt="Materials & texture" />
+        <span class="sceneTile__pill">SHOP SCENE (1) <span aria-hidden="true">→</span></span>
+      </div>
+      <div class="sceneTile__meta">
+        <h3>Materials & Texture</h3>
+      </div>
+    </a>
+
+    <a class="sceneTile sceneTile--wide" href="#warm-metals">
+      <div class="sceneTile__media">
+        <img src="assets/img/heroorany/20.png" alt="Warm metals" />
+        <span class="sceneTile__pill">SHOP SCENE (1) <span aria-hidden="true">→</span></span>
+      </div>
+      <div class="sceneTile__meta">
+        <h3>Warm Metals</h3>
+      </div>
+    </a>
+  </div>
+</section>
+
+
+<section class="ig" aria-label="Janine in Real Homes">
+  <div class="wrap ig__head">
+    <h2 class="ig__title">Janine in Real Homes</h2>
+    <p class="ig__sub">
+      Mention us, tag us, or use <strong>#MyJanineHome</strong> in your photos for a chance to be featured below.
+    </p>
+
+    <a class="ig__link" href="#customer-gallery">View Customer Gallery</a>
+  </div>
+
+  <div class="ig__railWrap">
+  <div class="ig__rail" data-drag-gallery id="customer-gallery" tabindex="0"
+       aria-label="Customer gallery (drag to scroll)">
+
+    <figure class="igCard">
+      <img loading="lazy" decoding="async" referrerpolicy="no-referrer"
+           src="https://source.unsplash.com/1200x800/?interior,living-room,luxury&sig=1"
+           alt="Warm neutral living room"
+           onerror="this.onerror=null;this.src='assets/img/heroorany/5.png';" />
+      <figcaption class="igCard__cap">@nadiahhome</figcaption>
+    </figure>
+
+    <figure class="igCard">
+      <img loading="lazy" decoding="async" referrerpolicy="no-referrer"
+           src="https://source.unsplash.com/1200x800/?interior,sofa,neutral&sig=2"
+           alt="Neutral sofa styling"
+           onerror="this.onerror=null;this.src='assets/img/heroorany/10.png';" />
+      <figcaption class="igCard__cap">@thekhairhouse</figcaption>
+    </figure>
+
+    <figure class="igCard">
+      <img loading="lazy" decoding="async" referrerpolicy="no-referrer"
+           src="https://source.unsplash.com/1200x800/?interior,dining-room,table&sig=3"
+           alt="Calm dining space"
+           onerror="this.onerror=null;this.src='assets/img/heroorany/15.png';" />
+      <figcaption class="igCard__cap">@studio_aylana</figcaption>
+    </figure>
+
+    <figure class="igCard">
+      <img loading="lazy" decoding="async" referrerpolicy="no-referrer"
+           src="https://source.unsplash.com/1200x800/?interior,armchair,corner&sig=4"
+           alt="Accent chair corner"
+           onerror="this.onerror=null;this.src='assets/img/heroorany/30.png';" />
+      <figcaption class="igCard__cap">@casalune.kuala</figcaption>
+    </figure>
+
+    <figure class="igCard">
+      <img loading="lazy" decoding="async" referrerpolicy="no-referrer"
+           src="https://source.unsplash.com/1200x800/?interior,lighting,lamp&sig=5"
+           alt="Lighting and lamp interior"
+           onerror="this.onerror=null;this.src='assets/img/heroorany/20.png';" />
+      <figcaption class="igCard__cap">@homebyfaris</figcaption>
+    </figure>
+
+    <figure class="igCard">
+      <img loading="lazy" decoding="async" referrerpolicy="no-referrer"
+           src="https://source.unsplash.com/1200x800/?interior,bedroom,linen&sig=6"
+           alt="Bedroom warmth and texture"
+           onerror="this.onerror=null;this.src='assets/img/heroorany/5.png';" />
+      <figcaption class="igCard__cap">@rumah.senja</figcaption>
+    </figure>
+
+    <figure class="igCard">
+      <img loading="lazy" decoding="async" referrerpolicy="no-referrer"
+           src="https://source.unsplash.com/1200x800/?interior,curtains,neutral&sig=7"
+           alt="Soft neutral interior"
+           onerror="this.onerror=null;this.src='assets/img/heroorany/10.png';" />
+      <figcaption class="igCard__cap">@thelinenroom</figcaption>
+    </figure>
+
+    <figure class="igCard">
+      <img loading="lazy" decoding="async" referrerpolicy="no-referrer"
+           src="https://source.unsplash.com/1200x800/?interior,coffee-table,decor&sig=8"
+           alt="Coffee table styling"
+           onerror="this.onerror=null;this.src='assets/img/heroorany/15.png';" />
+      <figcaption class="igCard__cap">@by.athena.studio</figcaption>
+    </figure>
+
+    <figure class="igCard">
+      <img loading="lazy" decoding="async" referrerpolicy="no-referrer"
+           src="https://source.unsplash.com/1200x800/?interior,home,texture&sig=9"
+           alt="Texture detail in a home interior"
+           onerror="this.onerror=null;this.src='assets/img/heroorany/30.png';" />
+      <figcaption class="igCard__cap">@kualahomeedit</figcaption>
+    </figure>
+
+    <figure class="igCard">
+      <img loading="lazy" decoding="async" referrerpolicy="no-referrer"
+           src="https://source.unsplash.com/1200x800/?interior,modern,home&sig=10"
+           alt="Modern apartment interior"
+           onerror="this.onerror=null;this.src='assets/img/heroorany/20.png';" />
+      <figcaption class="igCard__cap">@thequietcorner</figcaption>
+    </figure>
+
+  </div>
+
+  <div class="ig__fade ig__fade--left" aria-hidden="true"></div>
+  <div class="ig__fade ig__fade--right" aria-hidden="true"></div>
+</div>
+
+</section>
+
+
+
+
+<!-- Inspiration Gallery (HoH-style) -->
+<section class="section section--alt" id="edit" aria-label="Inspiration gallery">
+  <div class="wrap inspo">
+    <div class="inspo__copy reveal">
+      <h2 class="inspo__title">Inspiration Gallery</h2>
+      <p class="muted">
+        Find your next inspiration and see how our House could look in your next project.
+      </p>
+      <a class="inspo__cta" href="#">Discover more</a>
+    </div>
+
+    <!-- Right side: carousel + pagination -->
+    <div class="inspo__media" aria-label="Inspiration cards">
+      <!-- Pagination (top right) -->
+      <div class="inspo__pager" aria-label="Pagination">
+        <button class="pagerBtn" type="button" data-inspo-prev aria-label="Previous">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M14.5 5.5L8.5 12l6 6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+
+        <button class="pagerBtn" type="button" data-inspo-next aria-label="Next">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M9.5 5.5l6 6.5-6 6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Viewport (hides overflow) -->
+      <div class="inspo__viewport" data-inspo-viewport>
+        <!-- Track (moves left/right via JS) -->
+        <div class="inspo__track" data-inspo-track>
+          <figure class="inspoCard reveal" data-parallax>
+            <div class="inspoCard__media">
+              <img src="assets/img/heroorany/potrait1.png" alt="Gallery inspiration" loading="lazy" />
+            </div>
+            <figcaption class="inspoCard__label">Gallery</figcaption>
+          </figure>
+
+          <figure class="inspoCard reveal" data-parallax>
+            <div class="inspoCard__media">
+              <img src="assets/img/heroorany/potrait2.png" alt="Instagram inspiration" loading="lazy" />
+            </div>
+            <figcaption class="inspoCard__label">Instagram</figcaption>
+          </figure>
+
+          <figure class="inspoCard reveal" data-parallax>
+            <div class="inspoCard__media">
+              <img src="assets/img/heroorany/potrait3.png" alt="Stories inspiration" loading="lazy" />
+            </div>
+            <figcaption class="inspoCard__label">Stories</figcaption>
+          </figure>
+
+          <figure class="inspoCard reveal" data-parallax>
+            <div class="inspoCard__media">
+              <img src="assets/img/heroorany/potrait4.png" alt="Lookbook inspiration" loading="lazy" />
+            </div>
+            <figcaption class="inspoCard__label">Lookbook</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+    <!-- Editorial split -->
+    <section class="section wrap" aria-label="Editorial">
+      <div class="split">
+        <div class="split__img reveal" data-parallax>
+          <img src="assets/img/heroorany/51.png" alt="Editorial interior scene" decoding="async" fetchpriority="high" />
+        </div>
+
+        <div class="split__copy reveal">
+          <p class="kicker">Journal</p>
+          <h2>The Winter Salon</h2>
+          <p class="muted">
+            A study in tactile contrast: bouclé, velvet, antique brass, and blue-and-white ceramics.
+            Built for a perfectionist client presentation: calm grid, rich type, micro-interactions.
+          </p>
+
+          <div class="quote">
+            <p>
+              “Luxury is never loud. It’s proportion, texture, and the confidence to leave space.”
+            </p>
+            <span class="quote__by">— Janine styling note (mock)</span>
+          </div>
+
+          <a class="btn" href="#">Read the story</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Inspiration gallery -->
+    <section class="section wrap" aria-label="Inspiration gallery">
+      <div class="sectionHead reveal">
+        <p class="kicker">Inspiration Gallery</p>
+        <h2>Pattern, texture, and warm light.</h2>
+      </div>
+
+      <div class="gallery" data-drag-gallery>
+        <a class="gItem" href="#" aria-label="Gallery image 1"><img src="assets/img/heroorany/20.png" alt="Interior scene" loading="lazy"></a>
+        <a class="gItem" href="#" aria-label="Gallery image 2"><img src="assets/img/heroorany/21.png" alt="Interior scene" loading="lazy"></a>
+        <a class="gItem" href="#" aria-label="Gallery image 3"><img src="assets/img/heroorany/22.png" alt="Interior scene" loading="lazy"></a>
+        <a class="gItem" href="#" aria-label="Gallery image 4"><img src="assets/img/heroorany/25.png" alt="Interior scene" loading="lazy"></a>
+        <a class="gItem" href="#" aria-label="Gallery image 5"><img src="assets/img/heroorany/31.png" alt="Interior scene" loading="lazy"></a>
+        <a class="gItem" href="#" aria-label="Gallery image 6"><img src="assets/img/heroorany/24.png" alt="Still life" loading="lazy"></a>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter" aria-label="Newsletter">
+      <div class="wrap newsletter__inner reveal">
+        <div class="newsletter__bg" aria-hidden="true">
+          <img src="assets/img/heroorany/24.png" alt="" loading="lazy" />
+        </div>
+
+        <div class="newsletter__content">
+          <p class="kicker kicker--light">Stay Connected</p>
+          <h2>Colour, craft, and curated arrivals — to your inbox.</h2>
+          <p class="muted muted--light">Mockup form. Your client will see a complete, realistic experience.</p>
+
+          <form class="form" action="#" onsubmit="return false;">
+            <label class="srOnly" for="email">Email</label>
+            <input id="email" type="email" placeholder="Email address" required />
+            <button class="btn" type="submit" data-toast="Thanks — you’re on the list.">Sign up</button>
+          </form>
+
+          <div class="newsletter__fine">
+            <span>By signing up, you agree to receive updates (mock).</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" aria-label="Footer">
+      <div class="wrap footer__grid">
+        <div>
+          <img src="assets/img/logo/1.png" alt="Janine" class="footer__logo" />
+          <p class="muted muted--light">
+            Established home furnishings with bespoke services — styled for contemporary living.
+          </p>
+          <div class="footer__chips">
+            <span class="chip">Great Eastern Mall</span>
+            <span class="chip">Jalan Ara</span>
+          </div>
+        </div>
+
+        <div>
+          <p class="footer__title">Shop</p>
+          <a class="footer__link" href="#">Furniture</a>
+          <a class="footer__link" href="#">Cushions</a>
+          <a class="footer__link" href="#">Lighting</a>
+          <a class="footer__link" href="#">Tableware</a>
+        </div>
+
+        <div>
+          <p class="footer__title">Services</p>
+          <a class="footer__link" href="#">Bespoke Upholstery</a>
+          <a class="footer__link" href="#">Curtains & Blinds</a>
+          <a class="footer__link" href="#">Decorating Advice</a>
+        </div>
+
+        <div>
+          <p class="footer__title">Help</p>
+          <a class="footer__link" href="#">Shipping</a>
+          <a class="footer__link" href="#">Returns</a>
+          <a class="footer__link" href="#">FAQ</a>
+          <a class="footer__link" href="#">Contact</a>
+        </div>
+      </div>
+
+      <div class="wrap footer__bottom">
+        <small>© <span data-year></span> Janine (Mockup). Built with HTML/CSS/JS.</small>
+        <small class="muted muted--light">Designed to present an elevated concept direction.</small>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Search modal -->
+  <div class="modal" data-search-modal aria-hidden="true">
+    <div class="modal__backdrop" data-close-search></div>
+    <div class="modal__panel" role="dialog" aria-label="Search">
+      <div class="modal__head">
+        <p class="modal__title">Search</p>
+        <button class="iconBtn" type="button" aria-label="Close search" data-close-search>×</button>
+      </div>
+      <input class="modal__input" type="search" placeholder="Try: chair, cushion, lamp..." />
+      <p class="muted">Mockup search UI only.</p>
+    </div>
+  </div>
+
+  <!-- Cart drawer -->
+  <aside class="drawer" data-cart aria-hidden="true">
+    <div class="drawer__backdrop" data-close-cart></div>
+    <div class="drawer__panel" role="dialog" aria-label="Cart">
+      <div class="drawer__head">
+        <p class="drawer__title">Cart</p>
+        <button class="iconBtn" type="button" aria-label="Close cart" data-close-cart>×</button>
+      </div>
+
+      <div class="drawer__items" data-cart-items>
+        <p class="muted">Your cart is empty.</p>
+      </div>
+
+      <div class="drawer__foot">
+        <div class="drawer__row">
+          <span class="muted">Subtotal</span>
+          <strong data-cart-total>RM 0</strong>
+        </div>
+        <button class="btn btn--full" type="button" data-toast="Mock checkout — ready for client demo.">Checkout</button>
+        <button class="btn btn--full btn--ghost" type="button" data-close-cart>Continue shopping</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Quickview -->
+  <div class="modal" data-quickview aria-hidden="true">
+    <div class="modal__backdrop" data-close-quickview></div>
+    <div class="modal__panel modal__panel--wide" role="dialog" aria-label="Quick view">
+      <div class="modal__head">
+        <p class="modal__title" data-qv-name>Product</p>
+        <button class="iconBtn" type="button" aria-label="Close" data-close-quickview>×</button>
+      </div>
+
+      <div class="qv">
+        <div class="qv__img">
+          <img data-qv-img src="assets/img/products/6.png" alt="" />
+        </div>
+        <div class="qv__copy">
+          <p class="kicker">Details</p>
+          <p class="qv__price" data-qv-price>RM 0</p>
+          <p class="muted" data-qv-desc>
+            Crafted for comfort and proportion — a refined accent piece for the modern home.
+          </p>
+
+          <div class="qv__row">
+            <span class="chip">Made for Janine (mock)</span>
+            <span class="chip">Delivery 7–14 days (mock)</span>
+          </div>
+
+          <div class="qv__actions" data-qv-actions>
+            <button class="btn" type="button" data-qv-add>Add to cart</button>
+            <button class="btn btn--ghost" type="button" data-close-quickview>Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" data-toast-root aria-live="polite" aria-atomic="true"></div>
+
+<script src="script.js" defer></script>
+</body>
+</html>

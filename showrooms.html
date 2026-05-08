@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Showrooms | Janine</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Toast must exist for your script.js click-toasts -->
+  <div class="toast" data-toast aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Topbar -->
+  <div class="topbar" role="region" aria-label="Topbar">
+    <div class="wrap topbar__inner">
+      <p class="topbar__msg">Appointments recommended (mock) • Styling advice available in-store (mock)</p>
+      <button class="topbar__close" type="button" aria-label="Close topbar" data-close-topbar>×</button>
+    </div>
+  </div>
+
+  <!-- Header (reuse EXACT hooks/classes) -->
+  <header class="header is-top has-topbar" data-header>
+    <div class="wrap header__inner">
+      <a class="brand" href="index.html" aria-label="Janine Home">
+<img
+  src="assets/img/logo/1.png"
+  data-logo
+  data-logo-top="assets/img/logo/2.png"
+  data-logo-scrolled="assets/img/logo/1.png"
+  alt="Janine"
+  class="brand__logo"
+/>
+
+
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <button class="nav__toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>
+          <span></span><span></span><span></span>
+        </button>
+
+        <div class="nav__panel" data-nav-panel>
+          <ul class="nav__list">
+            <li class="nav__item"><a href="index.html" class="nav__link">Home</a></li>
+            <li class="nav__item"><a href="shop.html" class="nav__link">Shop</a></li>
+            <li class="nav__item"><a href="fabrics-wallpapers.html" class="nav__link">Fabrics & Wallpapers</a></li>
+            <li class="nav__item"><a href="bespoke.html" class="nav__link">Bespoke</a></li>
+            <li class="nav__item"><a href="#" class="nav__link">Journal</a></li>
+            <li class="nav__item"><a href="showrooms.html" class="nav__link is-active">Showrooms</a></li>
+          </ul>
+
+          <div class="nav__actions">
+            <button class="iconBtn" type="button" aria-label="Search" data-open-search>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M10.5 3a7.5 7.5 0 105.1 13l3.7 3.7 1.4-1.4-3.7-3.7A7.5 7.5 0 0010.5 3zm0 2a5.5 5.5 0 110 11 5.5 5.5 0 010-11z"></path>
+              </svg>
+            </button>
+
+            <button class="iconBtn" type="button" aria-label="Cart" data-open-cart>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 18c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM7.2 6l.6 3h9.9l1.1-5H6.1L5.7 2H2v2h2l2.6 12.3c.2.9 1 1.7 2 1.7h10.1v-2H8.6l-.3-1.5h10.7c.9 0 1.7-.6 1.9-1.5L22 6H7.2z"></path>
+              </svg>
+              <span class="badge" data-cart-badge>0</span>
+            </button>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Showrooms Hero (single full-width image + editorial overlay) -->
+    <section class="showHero" aria-label="Showrooms hero">
+      <div class="showHero__media" aria-hidden="true">
+        <img src="assets/img/heroorany/52.png" alt="" loading="eager" decoding="async" />
+      </div>
+      <div class="showHero__shade" aria-hidden="true"></div>
+
+      <div class="wrap showHero__copy reveal">
+        <p class="kicker kicker--light">Janine / Showrooms</p>
+        <h1 class="showHero__title">Showrooms</h1>
+        <p class="showHero__sub">
+          Step into a calm, tactile world — curated rooms, considered materials, and personal guidance (mock).
+        </p>
+        <div class="showHero__actions">
+          <a class="btn btn--hero" href="#locations"><span>View locations</span></a>
+          <button class="btn btn--hero btn--heroGhost" type="button" data-toast="Mock: appointment request sent."><span>Book an appointment</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Locations -->
+    <section class="section" id="locations">
+      <div class="wrap">
+        <div class="sectionHead sectionHead--row reveal">
+          <div>
+            <p class="kicker">Visit</p>
+            <h2>Two spaces, one signature atmosphere</h2>
+            <p class="muted">Each showroom is designed as an editorial home — calm lighting, warm materials, and curated pieces.</p>
+          </div>
+          <a class="btn btn--ghost" href="#" data-toast="Mock: directions opened.">Get directions</a>
+        </div>
+
+        <div class="showGrid">
+          <!-- Card 1 -->
+          <article class="showCard reveal">
+            <div class="showCard__img">
+              <img src="assets/img/heroorany/11.png" alt="Great Eastern Mall showroom mood" loading="lazy" />
+            </div>
+
+            <div class="showCard__body">
+              <div class="showCard__top">
+                <h3 class="showCard__title">Great Eastern Mall</h3>
+                <span class="tag">Flagship</span>
+              </div>
+
+              <p class="showCard__meta">
+                Kuala Lumpur (mock) • Furniture, fabrics & styling consultations.
+              </p>
+
+              <div class="showCard__chips">
+                <span class="chip">Mon–Sun</span>
+                <span class="chip">10:00–19:00</span>
+                <span class="chip">Walk-ins welcome</span>
+              </div>
+
+              <div class="showCard__actions">
+                <button class="btn btn--small" type="button" data-toast="Mock: appointment request sent.">Book appointment</button>
+                <button class="btn btn--small btn--ghost" type="button" data-toast="Mock: map opened.">View map</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="showCard reveal">
+            <div class="showCard__img">
+              <img src="assets/img/heroorany/51.png" alt="Studio showroom mood" loading="lazy" />
+            </div>
+
+            <div class="showCard__body">
+              <div class="showCard__top">
+                <h3 class="showCard__title">Jalan Ara Studio</h3>
+                <span class="tag">Studio</span>
+              </div>
+
+              <p class="showCard__meta">
+                Bangsar (mock) • Fabrics, wallpaper sampling & bespoke consultations.
+              </p>
+
+              <div class="showCard__chips">
+                <span class="chip">Tue–Sat</span>
+                <span class="chip">11:00–18:00</span>
+                <span class="chip">Appointment preferred</span>
+              </div>
+
+              <div class="showCard__actions">
+                <button class="btn btn--small" type="button" data-toast="Mock: consultation requested.">Request consultation</button>
+                <button class="btn btn--small btn--ghost" type="button" data-toast="Mock: gallery opened.">View gallery</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Map / Contact strip -->
+        <div class="showStrip reveal">
+          <div class="showStrip__left">
+            <p class="kicker">Need help choosing?</p>
+            <h3 class="showStrip__title">Bring a floor plan or a photo</h3>
+            <p class="muted">
+              Our team can help you build a cohesive room story: proportions, textures, and tonal harmony (mock).
+            </p>
+
+            <div class="showStrip__actions">
+              <button class="btn" type="button" data-toast="Mock: stylist call requested.">Speak to a stylist</button>
+              <a class="btn btn--ghost" href="bespoke.html">Explore bespoke</a>
+            </div>
+
+            <div class="showStrip__mini">
+              <div class="metaChip">
+                <span class="metaChip__label">Service</span>
+                <span class="metaChip__value">Decorating advice</span>
+              </div>
+              <div class="metaChip">
+                <span class="metaChip__label">In-store</span>
+                <span class="metaChip__value">Material library</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="showStrip__right">
+            <div class="mapCard" role="img" aria-label="Map placeholder">
+              <div class="mapCard__top">
+                <span class="kicker">Map</span>
+                <button class="pill" type="button" aria-label="Open directions" data-toast="Mock: directions opened.">↗</button>
+              </div>
+              <div class="mapCard__grid" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span><span></span>
+              </div>
+              <p class="mapCard__note">Embed Google Map later (mock placeholder).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery rail (drag) -->
+    <section class="section section--alt">
+      <div class="wrap">
+        <div class="sectionHead reveal">
+          <p class="kicker">Atmosphere</p>
+          <h2>Inside the showrooms</h2>
+          <p class="muted">A soft sequence of textures and rooms — drag to browse.</p>
+        </div>
+
+        <div class="gallery" data-drag-gallery tabindex="0" aria-label="Showroom gallery (drag to scroll)">
+          <!-- Use your local interiors -->
+          <div class="gItem reveal"><img src="assets/img/heroorany/26.png" alt="Showroom scene 1" loading="lazy" /></div>
+          <div class="gItem reveal"><img src="assets/img/heroorany/31.png" alt="Showroom scene 2" loading="lazy" /></div>
+          <div class="gItem reveal"><img src="assets/img/heroorany/32.png" alt="Showroom scene 3" loading="lazy" /></div>
+          <div class="gItem reveal"><img src="assets/img/heroorany/53.png" alt="Showroom scene 4" loading="lazy" /></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ / Practical info -->
+    <section class="section">
+      <div class="wrap">
+        <div class="sectionHead reveal">
+          <p class="kicker">Practical</p>
+          <h2>Before you visit</h2>
+          <p class="muted">Quick notes for client presentation (mock content).</p>
+        </div>
+
+        <div class="faqGrid">
+          <details class="faqItem reveal" open>
+            <summary class="faqQ">Do I need an appointment?</summary>
+            <div class="faqA">
+              Walk-ins are welcome for browsing. For fabrics, wallpapers, and bespoke consultations, booking is recommended.
+            </div>
+          </details>
+
+          <details class="faqItem reveal">
+            <summary class="faqQ">Can I borrow fabric samples?</summary>
+            <div class="faqA">
+              Yes (mock). Samples can be arranged for a small deposit and returned within a set window.
+            </div>
+          </details>
+
+          <details class="faqItem reveal">
+            <summary class="faqQ">Do you offer delivery and installation?</summary>
+            <div class="faqA">
+              Yes (mock). We can arrange delivery, assembly, and installation based on item type and location.
+            </div>
+          </details>
+
+          <details class="faqItem reveal">
+            <summary class="faqQ">What should I bring for styling advice?</summary>
+            <div class="faqA">
+              Photos, measurements, and a quick note on your preferred palette. If available, bring a floor plan.
+            </div>
+          </details>
+        </div>
+
+        <div class="ctaBand reveal" id="book">
+          <div class="ctaBand__copy">
+            <p class="kicker">Appointment</p>
+            <h3 class="ctaBand__title">Book a showroom visit</h3>
+            <p class="muted muted--light">A calm hour with our stylists — focused on your room, your taste, your timeline (mock).</p>
+          </div>
+          <div class="ctaBand__actions">
+            <button class="btn btn--full" type="button" data-toast="Mock: appointment request sent.">Request a time</button>
+            <button class="btn btn--full btn--ghost" type="button" data-toast="Mock: call requested.">Request a call</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" aria-label="Footer">
+      <div class="wrap footer__grid">
+        <div>
+          <img src="assets/img/logo/1.png" alt="Janine" class="footer__logo" />
+          <p class="muted muted--light">
+            Established home furnishings with bespoke services — styled for contemporary living.
+          </p>
+          <div class="footer__chips">
+            <span class="chip">Great Eastern Mall</span>
+            <span class="chip">Jalan Ara</span>
+          </div>
+        </div>
+
+        <div>
+          <p class="footer__title">Visit</p>
+          <a class="footer__link" href="#locations">Locations</a>
+          <a class="footer__link" href="#book">Book appointment</a>
+          <a class="footer__link" href="bespoke.html">Bespoke consultations</a>
+        </div>
+
+        <div>
+          <p class="footer__title">Explore</p>
+          <a class="footer__link" href="shop.html">Shop</a>
+          <a class="footer__link" href="fabrics-wallpapers.html">Fabrics & Wallpapers</a>
+          <a class="footer__link" href="#">Journal</a>
+        </div>
+
+        <div>
+          <p class="footer__title">Help</p>
+          <a class="footer__link" href="#" data-toast="Mock: email opened.">Email us</a>
+          <a class="footer__link" href="#" data-toast="Mock: phone call requested.">Call us</a>
+          <a class="footer__link" href="#" data-toast="Mock: WhatsApp opened.">WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="wrap footer__bottom">
+        <small>© <span data-year></span> Janine (Mockup). Built with HTML/CSS/JS.</small>
+        <small class="muted muted--light">Designed to present an elevated concept direction.</small>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Search modal (same hooks) -->
+  <div class="modal" data-search-modal aria-hidden="true">
+    <div class="modal__backdrop" data-close-search></div>
+    <div class="modal__panel" role="dialog" aria-label="Search">
+      <div class="modal__head">
+        <p class="modal__title">Search</p>
+        <button class="iconBtn" type="button" aria-label="Close search" data-close-search>×</button>
+      </div>
+      <input class="modal__input" type="search" placeholder="Try: chair, cushion, lamp..." />
+      <p class="muted">Mockup search UI only.</p>
+    </div>
+  </div>
+
+  <!-- Cart drawer (same hooks) -->
+  <aside class="drawer" data-cart aria-hidden="true">
+    <div class="drawer__backdrop" data-close-cart></div>
+    <div class="drawer__panel" role="dialog" aria-label="Cart">
+      <div class="drawer__head">
+        <p class="drawer__title">Cart</p>
+        <button class="iconBtn" type="button" aria-label="Close cart" data-close-cart>×</button>
+      </div>
+
+      <div class="drawer__items" data-cart-items>
+        <p class="muted">Your cart is empty.</p>
+      </div>
+
+      <div class="drawer__foot">
+        <div class="drawer__row">
+          <span class="muted">Subtotal</span>
+          <strong data-cart-total>RM 0</strong>
+        </div>
+        <button class="btn btn--full" type="button" data-toast="Mock checkout — ready for client demo.">Checkout</button>
+        <button class="btn btn--full btn--ghost" type="button" data-close-cart>Continue browsing</button>
+      </div>
+    </div>
+  </aside>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

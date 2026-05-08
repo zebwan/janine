@@ -1,0 +1,731 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Shop | Janine</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- IMPORTANT: put toast FIRST so script.js picks it as the toast element -->
+  <div class="toast" data-toast aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Topbar (same pattern) -->
+  <div class="topbar" role="region" aria-label="Topbar">
+    <div class="wrap topbar__inner">
+      <p class="topbar__msg">Complimentary styling advice (mock) • Delivery info shown at checkout (mock)</p>
+      <button class="topbar__close" type="button" aria-label="Close topbar" data-close-topbar>×</button>
+    </div>
+  </div>
+
+  <!-- Header (reuse EXACT behavior/classes/hooks) -->
+  <header class="header is-top has-topbar" data-header>
+    <div class="wrap header__inner">
+      <a class="brand" href="index.html" aria-label="Janine Home">
+<img
+  src="assets/img/logo/1.png"
+  data-logo
+  data-logo-top="assets/img/logo/2.png"
+  data-logo-scrolled="assets/img/logo/1.png"
+  alt="Janine"
+  class="brand__logo"
+/>
+
+
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <button class="nav__toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>
+          <span></span><span></span><span></span>
+        </button>
+
+        <div class="nav__panel" data-nav-panel>
+          <ul class="nav__list">
+            <li class="nav__item"><a href="index.html" class="nav__link">Home</a></li>
+
+            <li class="nav__item has-dd">
+              <a href="shop.html" class="nav__link is-active">Shop</a>
+
+              <!-- Mega dropdown (same structure, edit links only) -->
+              <div class="dd" role="dialog" aria-label="Shop menu">
+                <div class="dd__grid">
+                  <div class="dd__col">
+                    <p class="dd__title">Furniture</p>
+                    <a class="dd__link" href="shop.html#products">Sofas & Chairs</a>
+                    <a class="dd__link" href="shop.html#products">Tables</a>
+                    <a class="dd__link" href="shop.html#products">Storage</a>
+                  </div>
+
+                  <div class="dd__col">
+                    <p class="dd__title">Soft Furnishings</p>
+                    <a class="dd__link" href="shop.html#products">Cushions</a>
+                    <a class="dd__link" href="shop.html#products">Throws & Linens</a>
+                    <a class="dd__link" href="fabrics-wallpapers.html">Fabrics</a>
+                  </div>
+
+                  <div class="dd__col">
+                    <p class="dd__title">Lighting</p>
+                    <a class="dd__link" href="shop.html#products">Table Lamps</a>
+                    <a class="dd__link" href="shop.html#products">Wall Lights</a>
+                    <a class="dd__link" href="shop.html#products">Pendants</a>
+                  </div>
+
+                  <div class="dd__col dd__feature">
+                    <img src="assets/img/heroorany/11.png" alt="Interior editorial scene" loading="lazy" />
+                    <div class="dd__featureText">
+                      <p class="kicker">Editorial</p>
+                      <p class="dd__featureTitle">The Winter Salon</p>
+                      <p class="muted">Curated objects, warm metals, and tactile fabrics — styled for modern heritage homes.</p>
+                      <a class="btn btn--ghost" href="bespoke.html">Explore</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="nav__item"><a href="fabrics-wallpapers.html" class="nav__link">Fabrics & Wallpapers</a></li>
+            <li class="nav__item"><a href="bespoke.html" class="nav__link">Bespoke</a></li>
+            <li class="nav__item"><a href="#" class="nav__link">Journal</a></li>
+            <li class="nav__item"><a href="showrooms.html" class="nav__link">Showrooms</a></li>
+          </ul>
+
+          <div class="nav__actions">
+            <button class="iconBtn" type="button" aria-label="Search" data-open-search>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M10.5 3a7.5 7.5 0 105.1 13l3.7 3.7 1.4-1.4-3.7-3.7A7.5 7.5 0 0010.5 3zm0 2a5.5 5.5 0 110 11 5.5 5.5 0 010-11z"></path>
+              </svg>
+            </button>
+
+            <button class="iconBtn" type="button" aria-label="Cart" data-open-cart>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 18c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM7.2 6l.6 3h9.9l1.1-5H6.1L5.7 2H2v2h2l2.6 12.3c.2.9 1 1.7 2 1.7h10.1v-2H8.6l-.3-1.5h10.7c.9 0 1.7-.6 1.9-1.5L22 6H7.2z"></path>
+              </svg>
+              <span class="badge" data-cart-badge>0</span>
+            </button>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- SINGLE IMAGE HERO (OKA-like) -->
+    <section class="hero hero--overlay hero--plp" aria-label="Shop hero">
+        <div class="hero__shade" aria-hidden="true"></div>
+        <div class="plpHeroText wrap reveal">
+  <p class="kicker kicker--light">Janine / Shop</p>
+  <h1 class="plpHeroText__title">Shop</h1>
+  <p class="plpHeroText__sub">
+    A curated edit of furniture, textiles, lighting, and tableware — presented with quiet, editorial restraint.
+  </p>
+
+  <div class="plpHeroText__actions">
+    <a class="btn btn--hero" href="#products"><span>Browse all</span></a>
+    <a class="btn btn--hero btn--heroGhost" href="bespoke.html"><span>Bespoke enquiry</span></a>
+  </div>
+</div>
+
+
+      <div class="hero__media">
+        <div class="hero__slides">
+          <figure class="heroSlide is-active">
+            <img
+              src="assets/img/heroorany/51.png"
+              alt="Janine shop editorial"
+              loading="eager"
+              decoding="async"
+            />
+          </figure>
+        </div>
+        <div class="hero__shade" aria-hidden="true"></div>
+      </div>
+
+      <div class="hero__copy">
+        <div class="hero__copyInner">
+          <p class="kicker kicker--light">Janine / Shop</p>
+
+          <h1 class="hero__title hero__title--overlay">
+            <span>Shop</span>
+            <span class="hero__titleAccent">A curated edit for the artful home</span>
+          </h1>
+
+          <p class="hero__sub hero__sub--overlay">
+            Furniture, textiles, lighting, and tableware — presented in a quiet, editorial rhythm (mockup).
+          </p>
+
+          <div class="hero__cta hero__cta--overlay">
+            <a class="btn btn--hero" href="#products"><span>Browse all</span></a>
+            <a class="btn btn--hero btn--heroGhost" href="bespoke.html"><span>Bespoke enquiry</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLP BAR + GRID -->
+    <section class="plp" id="products" aria-label="Product listing">
+      <div class="wrap">
+        <div class="plpBar reveal">
+          <div class="plpFilters" role="group" aria-label="Filters (mock)">
+            <button class="chipBtn is-active" type="button" data-toast="Filter applied (mock): All">All</button>
+            <button class="chipBtn" type="button" data-toast="Filter applied (mock): Furniture">Furniture</button>
+            <button class="chipBtn" type="button" data-toast="Filter applied (mock): Soft Furnishings">Soft Furnishings</button>
+            <button class="chipBtn" type="button" data-toast="Filter applied (mock): Tableware">Tableware</button>
+            <button class="chipBtn" type="button" data-toast="Filter applied (mock): Lighting">Lighting</button>
+          </div>
+
+          <div class="plpMeta">
+            <span class="muted">Showing 18 items</span>
+
+            <label class="srOnly" for="sort">Sort</label>
+            <select class="plpSort" id="sort" aria-label="Sort (mock)">
+              <option>Featured</option>
+              <option>Newest</option>
+              <option>Price: Low to High</option>
+              <option>Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="plpGrid" aria-label="Products">
+          <!-- 1 -->
+          <article class="plpCard reveal" data-product data-name="Blue Willow Dinner Plate" data-price="220" data-img="assets/img/products/1.png">
+            <a class="plpLink" href="#" aria-label="Blue Willow Dinner Plate">
+              <div class="plpMedia">
+                <img class="plpImg plpImg--main" src="assets/img/products/1.png" alt="Blue Willow Dinner Plate" loading="lazy" />
+                <img class="plpImg plpImg--alt" src="assets/img/products/2.png" alt="" aria-hidden="true" loading="lazy" />
+              </div>
+            </a>
+            <div class="plpInfo">
+              <h3 class="plpName">Blue Willow Dinner Plate</h3>
+              <div class="plpRow">
+                <span class="plpPrice">RM 220</span>
+                <span class="tag">New</span>
+              </div>
+              <div class="plpActions">
+                <button class="btn btn--small btn--ghost" type="button" data-quickview>Quick view</button>
+                <button class="btn btn--small" type="button" data-add>Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2 -->
+          <article class="plpCard reveal" data-product data-name="Blue Willow Plate Set (4 pcs)" data-price="390" data-img="assets/img/products/2.png">
+            <a class="plpLink" href="#" aria-label="Blue Willow Plate Set (4 pcs)">
+              <div class="plpMedia">
+                <img class="plpImg plpImg--main" src="assets/img/products/2.png" alt="Blue Willow Plate Set (4 pcs)" loading="lazy" />
+                <img class="plpImg plpImg--alt" src="assets/img/products/14.png" alt="" aria-hidden="true" loading="lazy" />
+              </div>
+            </a>
+            <div class="plpInfo">
+              <h3 class="plpName">Blue Willow Plate Set (4 pcs)</h3>
+              <div class="plpRow">
+                <span class="plpPrice">RM 390</span>
+                <span class="tag">Limited</span>
+              </div>
+              <div class="plpActions">
+                <button class="btn btn--small btn--ghost" type="button" data-quickview>Quick view</button>
+                <button class="btn btn--small" type="button" data-add>Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3 -->
+          <article class="plpCard reveal" data-product data-name="Sculpted Accent Chair" data-price="1890" data-img="assets/img/products/3.png">
+            <a class="plpLink" href="#" aria-label="Sculpted Accent Chair">
+              <div class="plpMedia">
+                <img class="plpImg plpImg--main" src="assets/img/products/3.png" alt="Sculpted Accent Chair" loading="lazy" />
+                <img class="plpImg plpImg--alt" src="assets/img/products/4.png" alt="" aria-hidden="true" loading="lazy" />
+              </div>
+            </a>
+            <div class="plpInfo">
+              <h3 class="plpName">Sculpted Accent Chair</h3>
+              <div class="plpRow">
+                <span class="plpPrice">RM 1,890</span>
+                <span class="tag">Best</span>
+              </div>
+              <div class="plpActions">
+                <button class="btn btn--small btn--ghost" type="button" data-quickview>Quick view</button>
+                <button class="btn btn--small" type="button" data-add>Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4 -->
+          <article class="plpCard reveal" data-product data-name="Upholstered Armchair" data-price="1750" data-img="assets/img/products/5.png">
+            <a class="plpLink" href="#" aria-label="Upholstered Armchair">
+              <div class="plpMedia">
+                <img class="plpImg plpImg--main" src="assets/img/products/5.png" alt="Upholstered Armchair" loading="lazy" />
+                <img class="plpImg plpImg--alt" src="assets/img/products/17.png" alt="" aria-hidden="true" loading="lazy" />
+              </div>
+            </a>
+            <div class="plpInfo">
+              <h3 class="plpName">Upholstered Armchair</h3>
+              <div class="plpRow">
+                <span class="plpPrice">RM 1,750</span>
+                <span class="tag">New</span>
+              </div>
+              <div class="plpActions">
+                <button class="btn btn--small btn--ghost" type="button" data-quickview>Quick view</button>
+                <button class="btn btn--small" type="button" data-add>Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5 -->
+          <article class="plpCard reveal" data-product data-name="Floral Velvet Cushion" data-price="290" data-img="assets/img/products/6.png">
+            <a class="plpLink" href="#" aria-label="Floral Velvet Cushion">
+              <div class="plpMedia">
+                <img class="plpImg plpImg--main" src="assets/img/products/6.png" alt="Floral Velvet Cushion" loading="lazy" />
+                <img class="plpImg plpImg--alt" src="assets/img/products/7.png" alt="" aria-hidden="true" loading="lazy" />
+              </div>
+            </a>
+            <div class="plpInfo">
+              <h3 class="plpName">Floral Velvet Cushion</h3>
+              <div class="plpRow">
+                <span class="plpPrice">RM 290</span>
+                <span class="tag">Edit</span>
+              </div>
+              <div class="plpActions">
+                <button class="btn btn--small btn--ghost" type="button" data-quickview>Quick view</button>
+                <button class="btn btn--small" type="button" data-add>Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6 -->
+          <article class="plpCard reveal" data-product data-name="Ivory Linen Cushion" data-price="240" data-img="assets/img/products/25.png">
+            <a class="plpLink" href="#" aria-label="Ivory Linen Cushion">
+              <div class="plpMedia">
+                <img class="plpImg plpImg--main" src="assets/img/products/25.png" alt="Ivory Linen Cushion" loading="lazy" />
+                <img class="plpImg plpImg--alt" src="assets/img/products/26.png" alt="" aria-hidden="true" loading="lazy" />
+              </div>
+            </a>
+            <div class="plpInfo">
+              <h3 class="plpName">Ivory Linen Cushion</h3>
+              <div class="plpRow">
+                <span class="plpPrice">RM 240</span>
+                <span class="tag">Core</span>
+              </div>
+              <div class="plpActions">
+                <button class="btn btn--small btn--ghost" type="button" data-quickview>Quick view</button>
+                <button class="btn btn--small" type="button" data-add>Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7 -->
+          <article class="plpCard reveal" data-product data-name="Olive Textured Throw" data-price="360" data-img="assets/img/products/27.png">
+            <a class="plpLink" href="#" aria-label="Olive Textured Throw">
+              <div class="plpMedia">
+                <img class="plpImg plpImg--main" src="assets/img/products/27.png" alt="Olive Textured Throw" loading="lazy" />
+                <img class="plpImg plpImg--alt" src="assets/img/products/28.png" alt="" aria-hidden="true" loading="lazy" />
+              </div>
+            </a>
+            <div class="plpInfo">
+              <h3 class="plpName">Olive Textured Throw</h3>
+              <div class="plpRow">
+                <span class="plpPrice">RM 360</span>
+                <span class="tag">Edit</span>
+              </div>
+              <div class="plpActions">
+                <button class="btn btn--small btn--ghost" type="button" data-quickview>Quick view</button>
+                <button class="btn btn--small" type="button" data-add>Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 8 -->
+          <article class="plpCard reveal" data-product data-name="Brass Table Lamp" data-price="520" data-img="assets/img/products/29.png">
+            <a class="plpLink" href="#" aria-label="Brass Table Lamp">
+              <div class="plpMedia">
+                <img class="plpImg plpImg--main" src="assets/img/products/29.png" alt="Brass Table Lamp" loading="lazy" />
+                <img class="plpImg plpImg--alt" src="assets/img/products/31.png" alt="" aria-hidden="true" loading="lazy" />
+              </div>
+            </a>
+            <div class="plpInfo">
+              <h3 class="plpName">Brass Table Lamp</h3>
+              <div class="plpRow">
+                <span class="plpPrice">RM 520</span>
+                <span class="tag">New</span>
+              </div>
+              <div class="plpActions">
+                <button class="btn btn--small btn--ghost" type="button" data-quickview>Quick view</button>
+                <button class="btn btn--small" type="button" data-add>Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 9 -->
+          <article class="plpCard reveal" data-product data-name="Pendant Light" data-price="480" data-img="assets/img/products/30.png">
+            <a class="plpLink" href="#" aria-label="Pendant Light">
+              <div class="plpMedia">
+                <img class="plpImg plpImg--main" src="assets/img/products/30.png" alt="Pendant Light" loading="lazy" />
+                <img class="plpImg plpImg--alt" src="assets/img/products/29.png" alt="" aria-hidden="true" loading="lazy" />
+              </div>
+            </a>
+            <div class="plpInfo">
+              <h3 class="plpName">Pendant Light</h3>
+              <div class="plpRow">
+                <span class="plpPrice">RM 480</span>
+                <span class="tag">Core</span>
+              </div>
+              <div class="plpActions">
+                <button class="btn btn--small btn--ghost" type="button" data-quickview>Quick view</button>
+                <button class="btn btn--small" type="button" data-add>Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 10 -->
+          <article class="plpCard reveal" data-product data-name="Wall Sconce" data-price="420" data-img="assets/img/products/31.png">
+            <a class="plpLink" href="#" aria-label="Wall Sconce">
+              <div class="plpMedia">
+                <img class="plpImg plpImg--main" src="assets/img/products/31.png" alt="Wall Sconce" loading="lazy" />
+                <img class="plpImg plpImg--alt" src="assets/img/products/30.png" alt="" aria-hidden="true" loading="lazy" />
+              </div>
+            </a>
+            <div class="plpInfo">
+              <h3 class="plpName">Wall Sconce</h3>
+              <div class="plpRow">
+                <span class="plpPrice">RM 420</span>
+                <span class="tag">Edit</span>
+              </div>
+              <div class="plpActions">
+                <button class="btn btn--small btn--ghost" type="button" data-quickview>Quick view</button>
+                <button class="btn btn--small" type="button" data-add>Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 11 -->
+          <article class="plpCard reveal" data-product data-name="Solid Wood Coffee Table" data-price="1290" data-img="assets/img/products/18.png">
+            <a class="plpLink" href="#" aria-label="Solid Wood Coffee Table">
+              <div class="plpMedia">
+                <img class="plpImg plpImg--main" src="assets/img/products/18.png" alt="Solid Wood Coffee Table" loading="lazy" />
+                <img class="plpImg plpImg--alt" src="assets/img/products/16.png" alt="" aria-hidden="true" loading="lazy" />
+              </div>
+            </a>
+            <div class="plpInfo">
+              <h3 class="plpName">Solid Wood Coffee Table</h3>
+              <div class="plpRow">
+                <span class="plpPrice">RM 1,290</span>
+                <span class="tag">Best</span>
+              </div>
+              <div class="plpActions">
+                <button class="btn btn--small btn--ghost" type="button" data-quickview>Quick view</button>
+                <button class="btn btn--small" type="button" data-add>Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 12 -->
+          <article class="plpCard reveal" data-product data-name="Dining Chair (Natural)" data-price="690" data-img="assets/img/products/19.png">
+            <a class="plpLink" href="#" aria-label="Dining Chair (Natural)">
+              <div class="plpMedia">
+                <img class="plpImg plpImg--main" src="assets/img/products/19.png" alt="Dining Chair (Natural)" loading="lazy" />
+                <img class="plpImg plpImg--alt" src="assets/img/products/13.png" alt="" aria-hidden="true" loading="lazy" />
+              </div>
+            </a>
+            <div class="plpInfo">
+              <h3 class="plpName">Dining Chair (Natural)</h3>
+              <div class="plpRow">
+                <span class="plpPrice">RM 690</span>
+                <span class="tag">Core</span>
+              </div>
+              <div class="plpActions">
+                <button class="btn btn--small btn--ghost" type="button" data-quickview>Quick view</button>
+                <button class="btn btn--small" type="button" data-add>Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 13 -->
+          <article class="plpCard reveal" data-product data-name="Ceramic Bowl" data-price="180" data-img="assets/img/products/15.png">
+            <a class="plpLink" href="#" aria-label="Ceramic Bowl">
+              <div class="plpMedia">
+                <img class="plpImg plpImg--main" src="assets/img/products/15.png" alt="Ceramic Bowl" loading="lazy" />
+                <img class="plpImg plpImg--alt" src="assets/img/products/1.png" alt="" aria-hidden="true" loading="lazy" />
+              </div>
+            </a>
+            <div class="plpInfo">
+              <h3 class="plpName">Ceramic Bowl</h3>
+              <div class="plpRow">
+                <span class="plpPrice">RM 180</span>
+                <span class="tag">New</span>
+              </div>
+              <div class="plpActions">
+                <button class="btn btn--small btn--ghost" type="button" data-quickview>Quick view</button>
+                <button class="btn btn--small" type="button" data-add>Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 14 -->
+          <article class="plpCard reveal" data-product data-name="Serving Tray (Gold)" data-price="210" data-img="assets/img/products/16.png">
+            <a class="plpLink" href="#" aria-label="Serving Tray (Gold)">
+              <div class="plpMedia">
+                <img class="plpImg plpImg--main" src="assets/img/products/16.png" alt="Serving Tray (Gold)" loading="lazy" />
+                <img class="plpImg plpImg--alt" src="assets/img/products/18.png" alt="" aria-hidden="true" loading="lazy" />
+              </div>
+            </a>
+            <div class="plpInfo">
+              <h3 class="plpName">Serving Tray (Gold)</h3>
+              <div class="plpRow">
+                <span class="plpPrice">RM 210</span>
+                <span class="tag">Edit</span>
+              </div>
+              <div class="plpActions">
+                <button class="btn btn--small btn--ghost" type="button" data-quickview>Quick view</button>
+                <button class="btn btn--small" type="button" data-add>Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 15 -->
+          <article class="plpCard reveal" data-product data-name="Accent Chair (Bouclé)" data-price="1690" data-img="assets/img/products/17.png">
+            <a class="plpLink" href="#" aria-label="Accent Chair (Bouclé)">
+              <div class="plpMedia">
+                <img class="plpImg plpImg--main" src="assets/img/products/17.png" alt="Accent Chair (Bouclé)" loading="lazy" />
+                <img class="plpImg plpImg--alt" src="assets/img/products/3.png" alt="" aria-hidden="true" loading="lazy" />
+              </div>
+            </a>
+            <div class="plpInfo">
+              <h3 class="plpName">Accent Chair (Bouclé)</h3>
+              <div class="plpRow">
+                <span class="plpPrice">RM 1,690</span>
+                <span class="tag">Best</span>
+              </div>
+              <div class="plpActions">
+                <button class="btn btn--small btn--ghost" type="button" data-quickview>Quick view</button>
+                <button class="btn btn--small" type="button" data-add>Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 16 -->
+          <article class="plpCard reveal" data-product data-name="Dining Chair (Upholstered)" data-price="650" data-img="assets/img/products/13.png">
+            <a class="plpLink" href="#" aria-label="Dining Chair (Upholstered)">
+              <div class="plpMedia">
+                <img class="plpImg plpImg--main" src="assets/img/products/13.png" alt="Dining Chair (Upholstered)" loading="lazy" />
+                <img class="plpImg plpImg--alt" src="assets/img/products/19.png" alt="" aria-hidden="true" loading="lazy" />
+              </div>
+            </a>
+            <div class="plpInfo">
+              <h3 class="plpName">Dining Chair (Upholstered)</h3>
+              <div class="plpRow">
+                <span class="plpPrice">RM 650</span>
+                <span class="tag">Core</span>
+              </div>
+              <div class="plpActions">
+                <button class="btn btn--small btn--ghost" type="button" data-quickview>Quick view</button>
+                <button class="btn btn--small" type="button" data-add>Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 17 -->
+          <article class="plpCard reveal" data-product data-name="Blue Willow Serving Plate" data-price="260" data-img="assets/img/products/14.png">
+            <a class="plpLink" href="#" aria-label="Blue Willow Serving Plate">
+              <div class="plpMedia">
+                <img class="plpImg plpImg--main" src="assets/img/products/14.png" alt="Blue Willow Serving Plate" loading="lazy" />
+                <img class="plpImg plpImg--alt" src="assets/img/products/2.png" alt="" aria-hidden="true" loading="lazy" />
+              </div>
+            </a>
+            <div class="plpInfo">
+              <h3 class="plpName">Blue Willow Serving Plate</h3>
+              <div class="plpRow">
+                <span class="plpPrice">RM 260</span>
+                <span class="tag">New</span>
+              </div>
+              <div class="plpActions">
+                <button class="btn btn--small btn--ghost" type="button" data-quickview>Quick view</button>
+                <button class="btn btn--small" type="button" data-add>Add to cart</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 18 (Bespoke / enquire mode) -->
+          <article class="plpCard reveal" data-product data-mode="enquire" data-name="Made-to-Order Upholstery (Consultation)" data-price="0" data-img="assets/img/heroorany/30.png">
+            <a class="plpLink" href="#" aria-label="Made-to-Order Upholstery (Consultation)">
+              <div class="plpMedia plpMedia--textile">
+                <img class="plpImg plpImg--main" src="assets/img/heroorany/30.png" alt="Made-to-Order Upholstery (Consultation)" loading="lazy" />
+                <img class="plpImg plpImg--alt" src="assets/img/heroorany/10.png" alt="" aria-hidden="true" loading="lazy" />
+              </div>
+            </a>
+            <div class="plpInfo">
+              <h3 class="plpName">Made-to-Order Upholstery (Consultation)</h3>
+              <div class="plpRow">
+                <span class="plpPrice"><span class="tag">Bespoke</span> Request Quote</span>
+                <span class="tag">Service</span>
+              </div>
+              <div class="plpActions">
+                <button class="btn btn--small btn--ghost" type="button" data-quickview>Quick view</button>
+                <button class="btn btn--small" type="button" data-enquire>Enquire</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Optional: “Janine in Real Homes” rail (keeps OKA/Andrew Martin vibe) -->
+    <section class="ig" aria-label="Janine in Real Homes">
+      <div class="wrap ig__head reveal">
+        <p class="kicker">In Real Homes</p>
+        <h2 class="ig__title">Janine in Real Homes</h2>
+        <p class="ig__sub">
+          A quiet stream of interiors — drag to browse (mock). Keep imagery furniture/interiors only.
+        </p>
+        <a class="ig__link" href="#" data-toast="Mock link — ready for client demo.">Explore the Journal</a>
+      </div>
+
+      <div class="ig__railWrap">
+        <div class="ig__fade ig__fade--left" aria-hidden="true"></div>
+        <div class="ig__fade ig__fade--right" aria-hidden="true"></div>
+
+        <div class="ig__rail" data-drag-gallery id="customer-gallery" tabindex="0" aria-label="Customer gallery (drag to scroll)">
+          <figure class="igCard">
+            <img referrerpolicy="no-referrer" loading="lazy" src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1400&q=70" alt="Warm interior styling" />
+            <figcaption class="igCard__cap">@janinehome</figcaption>
+          </figure>
+
+          <figure class="igCard">
+            <img referrerpolicy="no-referrer" loading="lazy" src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1400&q=70" alt="Living room vignette" />
+            <figcaption class="igCard__cap">@interiorsedit</figcaption>
+          </figure>
+
+          <figure class="igCard">
+            <img referrerpolicy="no-referrer" loading="lazy" src="https://images.unsplash.com/photo-1484101403633-562f891dc89a?auto=format&fit=crop&w=1400&q=70" alt="Textiles and cushions styling" />
+            <figcaption class="igCard__cap">@softfurnishings</figcaption>
+          </figure>
+
+          <figure class="igCard">
+            <img referrerpolicy="no-referrer" loading="lazy" src="https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=1400&q=70" alt="Lamp and side table detail" />
+            <figcaption class="igCard__cap">@lamplight</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer (same as homepage pattern) -->
+    <footer class="footer" aria-label="Footer">
+      <div class="wrap footer__grid">
+        <div>
+          <img src="assets/img/logo/1.png" alt="Janine" class="footer__logo" />
+          <p class="muted muted--light">
+            Established home furnishings with bespoke services — styled for contemporary living.
+          </p>
+          <div class="footer__chips">
+            <span class="chip">Great Eastern Mall</span>
+            <span class="chip">Jalan Ara</span>
+          </div>
+        </div>
+
+        <div>
+          <p class="footer__title">Shop</p>
+          <a class="footer__link" href="shop.html">Shop All</a>
+          <a class="footer__link" href="shop.html#products">Furniture</a>
+          <a class="footer__link" href="shop.html#products">Cushions</a>
+          <a class="footer__link" href="shop.html#products">Lighting</a>
+        </div>
+
+        <div>
+          <p class="footer__title">Services</p>
+          <a class="footer__link" href="bespoke.html">Bespoke Upholstery</a>
+          <a class="footer__link" href="fabrics-wallpapers.html">Curtains & Blinds</a>
+          <a class="footer__link" href="bespoke.html#enquiry">Decorating Advice</a>
+        </div>
+
+        <div>
+          <p class="footer__title">Help</p>
+          <a class="footer__link" href="#">Shipping</a>
+          <a class="footer__link" href="#">Returns</a>
+          <a class="footer__link" href="#">FAQ</a>
+          <a class="footer__link" href="#">Contact</a>
+        </div>
+      </div>
+
+      <div class="wrap footer__bottom">
+        <small>© <span data-year></span> Janine (Mockup). Built with HTML/CSS/JS.</small>
+        <small class="muted muted--light">Designed to present an elevated concept direction.</small>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Search modal -->
+  <div class="modal" data-search-modal aria-hidden="true">
+    <div class="modal__backdrop" data-close-search></div>
+    <div class="modal__panel" role="dialog" aria-label="Search">
+      <div class="modal__head">
+        <p class="modal__title">Search</p>
+        <button class="iconBtn" type="button" aria-label="Close search" data-close-search>×</button>
+      </div>
+      <input class="modal__input" type="search" placeholder="Try: chair, cushion, lamp..." />
+      <p class="muted">Mockup search UI only.</p>
+    </div>
+  </div>
+
+  <!-- Cart drawer -->
+  <aside class="drawer" data-cart aria-hidden="true">
+    <div class="drawer__backdrop" data-close-cart></div>
+    <div class="drawer__panel" role="dialog" aria-label="Cart">
+      <div class="drawer__head">
+        <p class="drawer__title">Cart</p>
+        <button class="iconBtn" type="button" aria-label="Close cart" data-close-cart>×</button>
+      </div>
+
+      <div class="drawer__items" data-cart-items>
+        <p class="muted">Your cart is empty.</p>
+      </div>
+
+      <div class="drawer__foot">
+        <div class="drawer__row">
+          <span class="muted">Subtotal</span>
+          <strong data-cart-total>RM 0</strong>
+        </div>
+        <button class="btn btn--full" type="button" data-toast="Mock checkout — ready for client demo.">Checkout</button>
+        <button class="btn btn--full btn--ghost" type="button" data-close-cart>Continue shopping</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Quickview -->
+  <div class="modal" data-quickview aria-hidden="true">
+    <div class="modal__backdrop" data-close-quickview></div>
+    <div class="modal__panel modal__panel--wide" role="dialog" aria-label="Quick view">
+      <div class="modal__head">
+        <p class="modal__title" data-qv-name>Product</p>
+        <button class="iconBtn" type="button" aria-label="Close" data-close-quickview>×</button>
+      </div>
+
+      <div class="qv">
+        <div class="qv__img">
+          <img data-qv-img src="assets/img/products/6.png" alt="" />
+        </div>
+        <div class="qv__copy">
+          <p class="kicker">Details</p>
+          <p class="qv__price" data-qv-price>RM 0</p>
+          <p class="muted" data-qv-desc>
+            Crafted for comfort and proportion — a refined accent piece for the modern home.
+          </p>
+
+          <div class="qv__row">
+            <span class="chip">Made for Janine (mock)</span>
+            <span class="chip">Delivery 7–14 days (mock)</span>
+          </div>
+
+          <div class="qv__actions" data-qv-actions>
+            <button class="btn" type="button" data-qv-add>Add to cart</button>
+            <button class="btn btn--ghost" type="button" data-close-quickview>Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
